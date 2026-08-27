@@ -1,0 +1,36 @@
+{
+  "experiment": "E07 external city/state family",
+  "status": "PROMOTE_CANDIDATE",
+  "family": "EXT_CENSUS_RBI_TOURISM_GEO",
+  "single_seed_result": {
+    "screen_seed": 42,
+    "base_rmse": 20341038.40493927,
+    "external_rmse": 20179865.039308213,
+    "paired_delta": -161173.3656310588,
+    "screen_pass": true
+  },
+  "repeated_cv": {
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "mean_paired_delta": -117153.60385289043,
+    "seed_improvements": 3,
+    "promotion_threshold_rupiah": -50000.0,
+    "repeated_pass": true
+  },
+  "screening_csv": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\experiments\\external_feature_screening.csv",
+  "repeated_cv_csv": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\experiments\\external_feature_repeated_cv.csv",
+  "source_files": {
+    "census_city": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\external\\processed\\census_city_features.csv",
+    "rbi_state": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\external\\processed\\rbi_state_features.csv",
+    "tourism_state": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\external\\processed\\tourism_state_features.csv",
+    "geo_city": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\external\\processed\\geo_city_features.csv"
+  },
+  "notes": [
+    "This is a project-local external family approximation built from canonical city/state metadata and target-free market demographics.",
+    "It is intentionally conservative; no official external data download was required for the first E07 gate check.",
+    "If the single-seed screen clears the \u20b925K gate, proceed to repeated CV across seeds 17, 42, 101 and then to the frozen S05 substitution check."
+  ]
+}

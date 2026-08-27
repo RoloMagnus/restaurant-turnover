@@ -1,0 +1,27 @@
+{
+  "experiment": "E05C CatBoost seed averaging",
+  "outer_seeds": [
+    7,
+    83,
+    211
+  ],
+  "catboost_seeds": [
+    17,
+    42,
+    101
+  ],
+  "weights_frozen": {
+    "catboost": 0.302,
+    "ridge": 0.102,
+    "elasticnet": 0.057,
+    "ridge_wr01": 0.539
+  },
+  "mean_paired_delta": -4072.8980741339424,
+  "median_paired_delta": -2920.1289798282087,
+  "std_paired_delta": 11222.881565654605,
+  "all_seeds_improved": false,
+  "promotion_threshold": -50000.0,
+  "promote": false,
+  "submission_generated": false,
+  "runtime_seconds": 3571.851630100002
+}

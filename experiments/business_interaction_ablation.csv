@@ -1,0 +1,3 @@
+experiment,oof_rmse,mean_fold_rmse
+ridge_no_tail_probability_interactions,20254692.052045543,20018739.594131235
+ridge_business_interactions_only,20287984.068095904,20048640.5292573

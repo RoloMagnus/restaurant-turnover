@@ -1,0 +1,50 @@
+Raw City,Candidate,Similarity,Count
+bhubaneswar,bhubaneshwar,95.65217391304348,27
+bhubaneshwar,bhubaneswar,95.65217391304348,9
+bhubneshwar,bhubaneshwar,95.65217391304348,4
+gandhinagar,gandhi nagar,95.65217391304348,3
+gandhi nagar,gandhinagar,95.65217391304348,2
+bangalore,banagalore,94.73684210526316,665
+banagalore,bangalore,94.73684210526316,1
+banaglore,banagalore,94.73684210526316,1
+sahibabad,shahibabad,94.73684210526316,1
+shahibabad,sahibabad,94.73684210526316,1
+hyderabad,hderabad,94.11764705882352,368
+banglore,bangalore,94.11764705882352,14
+tirupathi,tirupati,94.11764705882352,3
+hderabad,hyderabad,94.11764705882352,1
+tirupati,tirupathi,94.11764705882352,1
+gurgaon,guragaon,93.33333333333333,217
+kolkata,kolkata`,93.33333333333333,119
+guragaon,gurgaon,93.33333333333333,1
+kolkata`,kolkata,93.33333333333333,1
+muzaffarpur,muzzafarpur,90.9090909090909,1
+muzzafarpur,muzaffarpur,90.9090909090909,1
+new delhi,new dehli,88.88888888888889,204
+ghaziabad,gaziabaad,88.88888888888889,16
+mangalore,bangalore,88.88888888888889,11
+panchkula,punchkula,88.88888888888889,3
+gajiabaad,gaziabaad,88.88888888888889,1
+gaziabaad,ghaziabad,88.88888888888889,1
+new dehli,new delhi,88.88888888888889,1
+punchkula,panchkula,88.88888888888889,1
+visakhapatnam,vsakhapttnam,88.0,7
+vsakhapttnam,visakhapatnam,88.0,1
+gurgoan,gurgaon,85.71428571428572,4
+sonipat,sonepat,85.71428571428572,2
+nellore,vellore,85.71428571428572,1
+sonepat,sonipat,85.71428571428572,1
+vellore,nellore,85.71428571428572,1
+jaipur,raipur,83.33333333333334,53
+raipur,jaipur,83.33333333333334,5
+gurga,gurgaon,83.33333333333334,1
+jaspur,jaipur,83.33333333333334,1
+jabalpur,sambalpur,82.35294117647058,7
+sambalpur,jabalpur,82.35294117647058,2
+jagdalpur,jabalpur,82.35294117647058,1
+noida,nouda,80.0,389
+udaipur,rudrapur,80.0,4
+rudrapur,udaipur,80.0,3
+nouda,noida,80.0,1
+pondi,pondy,80.0,1
+pondy,pondi,80.0,1

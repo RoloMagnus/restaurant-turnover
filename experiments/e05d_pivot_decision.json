@@ -1,0 +1,204 @@
+{
+  "experiment": "E05D Structural Pivot",
+  "status": "REJECT",
+  "rule": "mean paired improvement vs S05 >= \u20b950K and at least 2/3 seeds improve",
+  "baseline_s05_oof_rmse": 20097389.205713525,
+  "promotion_threshold": -50000.0,
+  "summary": [
+    {
+      "model_name": "extratrees",
+      "mean_paired_delta": 46813.811284422874,
+      "seeds_improved": 0,
+      "mean_candidate_oof_rmse": 21043730.629297577,
+      "mean_replacement_rmse": 19991821.60716601,
+      "promotion_threshold": -50000.0,
+      "promote": false
+    },
+    {
+      "model_name": "lightgbm",
+      "mean_paired_delta": 341918.5779158485,
+      "seeds_improved": 0,
+      "mean_candidate_oof_rmse": 24413250.00343815,
+      "mean_replacement_rmse": 20286926.373797435,
+      "promotion_threshold": -50000.0,
+      "promote": false
+    },
+    {
+      "model_name": "xgboost",
+      "mean_paired_delta": 572813.5168609085,
+      "seeds_improved": 0,
+      "mean_candidate_oof_rmse": 26515797.136655357,
+      "mean_replacement_rmse": 20517821.312742498,
+      "promotion_threshold": -50000.0,
+      "promote": false
+    }
+  ],
+  "full_rows": [
+    {
+      "model_name": "extratrees",
+      "outer_seed": 7,
+      "architecture": "extratrees",
+      "candidate_oof_rmse": 20980355.797428716,
+      "replacement_rmse": 19942444.903196227,
+      "s05_rmse": 19885279.585300528,
+      "paired_delta": 57165.31789569929,
+      "promote": false,
+      "params": {
+        "n_estimators": 1200,
+        "max_depth": 16,
+        "min_samples_leaf": 1,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    {
+      "model_name": "extratrees",
+      "outer_seed": 83,
+      "architecture": "extratrees",
+      "candidate_oof_rmse": 21021818.51222264,
+      "replacement_rmse": 19984715.731949627,
+      "s05_rmse": 19924341.430375244,
+      "paired_delta": 60374.30157438293,
+      "promote": false,
+      "params": {
+        "n_estimators": 1200,
+        "max_depth": 16,
+        "min_samples_leaf": 1,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    {
+      "model_name": "extratrees",
+      "outer_seed": 211,
+      "architecture": "extratrees",
+      "candidate_oof_rmse": 21129017.578241374,
+      "replacement_rmse": 20048304.186352182,
+      "s05_rmse": 20025402.371968996,
+      "paired_delta": 22901.8143831864,
+      "promote": false,
+      "params": {
+        "n_estimators": 1200,
+        "max_depth": 16,
+        "min_samples_leaf": 1,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    {
+      "model_name": "xgboost",
+      "outer_seed": 7,
+      "architecture": "xgboost",
+      "candidate_oof_rmse": 27182437.758815344,
+      "replacement_rmse": 20543427.46877151,
+      "s05_rmse": 19885279.585300528,
+      "paired_delta": 658147.8834709823,
+      "promote": false,
+      "params": {
+        "n_estimators": 1500,
+        "learning_rate": 0.03,
+        "max_depth": 4,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    {
+      "model_name": "xgboost",
+      "outer_seed": 83,
+      "architecture": "xgboost",
+      "candidate_oof_rmse": 25786249.559281398,
+      "replacement_rmse": 20445487.43467365,
+      "s05_rmse": 19924341.430375244,
+      "paired_delta": 521146.00429840386,
+      "promote": false,
+      "params": {
+        "n_estimators": 1500,
+        "learning_rate": 0.03,
+        "max_depth": 4,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    {
+      "model_name": "xgboost",
+      "outer_seed": 211,
+      "architecture": "xgboost",
+      "candidate_oof_rmse": 26578704.09186933,
+      "replacement_rmse": 20564549.034782335,
+      "s05_rmse": 20025402.371968996,
+      "paired_delta": 539146.6628133394,
+      "promote": false,
+      "params": {
+        "n_estimators": 1500,
+        "learning_rate": 0.03,
+        "max_depth": 4,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    {
+      "model_name": "lightgbm",
+      "outer_seed": 7,
+      "architecture": "lightgbm",
+      "candidate_oof_rmse": 25522885.83504936,
+      "replacement_rmse": 20329232.948402394,
+      "s05_rmse": 19885279.585300528,
+      "paired_delta": 443953.3631018661,
+      "promote": false,
+      "params": {
+        "n_estimators": 1500,
+        "learning_rate": 0.03,
+        "num_leaves": 31,
+        "max_depth": 6,
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbose": -1
+      }
+    },
+    {
+      "model_name": "lightgbm",
+      "outer_seed": 83,
+      "architecture": "lightgbm",
+      "candidate_oof_rmse": 23616839.3484375,
+      "replacement_rmse": 20230318.43985195,
+      "s05_rmse": 19924341.430375244,
+      "paired_delta": 305977.0094767064,
+      "promote": false,
+      "params": {
+        "n_estimators": 1500,
+        "learning_rate": 0.03,
+        "num_leaves": 31,
+        "max_depth": 6,
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbose": -1
+      }
+    },
+    {
+      "model_name": "lightgbm",
+      "outer_seed": 211,
+      "architecture": "lightgbm",
+      "candidate_oof_rmse": 24100024.826827586,
+      "replacement_rmse": 20301227.73313797,
+      "s05_rmse": 20025402.371968996,
+      "paired_delta": 275825.36116897315,
+      "promote": false,
+      "params": {
+        "n_estimators": 1500,
+        "learning_rate": 0.03,
+        "num_leaves": 31,
+        "max_depth": 6,
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbose": -1
+      }
+    }
+  ],
+  "recommendation": "Archive the incremental branch after this structural pivot also fails the \u20b950K rule; do not continue model tweaking."
+}

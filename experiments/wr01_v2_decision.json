@@ -1,0 +1,18 @@
+{
+  "champion_v2_reference": "S05_E04",
+  "best_wr01_experiment": {
+    "experiment": "WR01_CITY_LEVEL",
+    "model": "sqrt_ridge",
+    "alpha": 10.0,
+    "mean_oof_rmse": 20074349.374154624,
+    "mean_fold_rmse": 19799628.180903822,
+    "fold_rmse_std": 3308857.7168561653
+  },
+  "frozen_s05_oof_rmse": 19907068.371422645,
+  "best_ensemble_oof_rmse": 19907068.371422645,
+  "best_ensemble_delta_vs_s05": 0.0,
+  "promotion_threshold": -50000.0,
+  "promote": false,
+  "submission_generated": false,
+  "runtime_seconds": 36.15004709999994
+}

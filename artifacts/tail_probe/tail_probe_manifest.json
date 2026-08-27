@@ -1,0 +1,48 @@
+{
+  "s05_submission_file": "S05_E04_challenger_predictions_rolusmagnus.csv",
+  "s05_sha256": "1cc7e1430e61d29eb269c921648d568c5e096bb767fd8a1662d4e8fbaa522aa4",
+  "baseline_lb_rmse": 12114937.2184766,
+  "s05_weights": {
+    "catboost": 0.302,
+    "ridge": 0.102,
+    "elasticnet": 0.057,
+    "ridge_wr01": 0.539
+  },
+  "frozen_top10_ids": [
+    20371,
+    20390,
+    20125,
+    20384,
+    20008,
+    20334,
+    20147,
+    20484,
+    20339,
+    20406
+  ],
+  "frozen_top20_ids": [
+    20371,
+    20390,
+    20125,
+    20384,
+    20008,
+    20334,
+    20147,
+    20484,
+    20339,
+    20406,
+    20457,
+    20357,
+    20070,
+    20120,
+    20252,
+    20263,
+    20005,
+    20240,
+    20064,
+    20259
+  ],
+  "timestamp": "2026-08-26T11:31:46.732829",
+  "adjustment_magnitude": 2500000,
+  "experiment_rules": "P0-P12 tail probe calibration study"
+}

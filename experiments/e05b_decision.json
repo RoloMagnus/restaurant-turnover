@@ -1,0 +1,36 @@
+{
+  "experiment": "E05B Bounded CatBoost Tuning",
+  "status": "PROMOTE",
+  "baseline_s05_oof_rmse": 20097389.205713525,
+  "best_trial_num": 21,
+  "best_oof_rmse": 19839072.48618854,
+  "absolute_improvement": -258316.71952498704,
+  "relative_improvement_pct": -1.285324759753121,
+  "best_hyperparameters": {
+    "iterations": 2000,
+    "learning_rate": 0.06786793161010113,
+    "depth": 5,
+    "l2_leaf_reg": 1.146473277599537,
+    "random_strength": 0.9295775619837179,
+    "bagging_temperature": 0.5673707254377677,
+    "allow_writing_files": false,
+    "verbose": false,
+    "random_state": 42
+  },
+  "component_weights": {
+    "catboost": 0.302,
+    "ridge": 0.102,
+    "elasticnet": 0.057,
+    "ridge_wr01": 0.539
+  },
+  "trials_completed": 50,
+  "decision": "PROMOTE",
+  "recommendation": "Strong improvement; recommend promotion to new CV champion",
+  "next_steps": [
+    "If ARCHIVE: Resume E05B with broader search, or activate tail expansion (S09)",
+    "If BORDERLINE: Consider dual-track (run both tail expansion + refined tuning)",
+    "If STRONG_CANDIDATE: Generate test predictions, compare S08 vs new submission on LB",
+    "If PROMOTE: Archive S05 as historical reference; use new model as CV champion"
+  ],
+  "created_at_utc": "2026-08-27T01:54:30.713729"
+}

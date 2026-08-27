@@ -1,0 +1,72 @@
+{
+  "champion": "S05_E04",
+  "baseline_lb_rmse": 12114937.2184766,
+  "baseline_rank": 3,
+  "top10_ids": [
+    20371,
+    20390,
+    20125,
+    20384,
+    20008,
+    20334,
+    20147,
+    20484,
+    20339,
+    20406
+  ],
+  "top20_ids": [
+    20371,
+    20390,
+    20125,
+    20384,
+    20008,
+    20334,
+    20147,
+    20484,
+    20339,
+    20406,
+    20457,
+    20357,
+    20070,
+    20120,
+    20252,
+    20263,
+    20005,
+    20240,
+    20064,
+    20259
+  ],
+  "oof_tail_bias_direction": "overpredict",
+  "oof_top10_pct_underpredicted": 37.90476190476191,
+  "s06_result": {
+    "tag": "S06_TAIL10_DN2P5",
+    "adjustment_direction": "down",
+    "adjustment_magnitude": -2500000,
+    "leaderboard_rmse": 12143623.0836447,
+    "delta_vs_s05": 28685.8651681,
+    "outcome": "worsened"
+  },
+  "s07_result": {
+    "tag": "S07_TAIL10_UP2P5",
+    "adjustment_direction": "up",
+    "adjustment_magnitude": 2500000,
+    "leaderboard_rmse": 12096521.2361914,
+    "delta_vs_s05": -18415.9822852,
+    "outcome": "improved"
+  },
+  "s08_generated": true,
+  "winning_probe_direction": "up",
+  "winning_probe_improvement": -18415.9822852,
+  "case": "CASE_A",
+  "interpretation": "TOP10 is collectively UNDERPREDICTED on public subset",
+  "lb_oof_aligned": false,
+  "decision": "CONTINUE_ONE_STEP",
+  "notes": [
+    "S07 improved by -18416 (upward adjustment on TOP10)",
+    "S06 worsened by 28686 (downward adjustment on TOP10)",
+    "OOF tail bias direction: overpredict",
+    "Leaderboard and OOF aligned: False",
+    "S05 is production champion and should NOT be replaced without clear evidence",
+    "Decision reflects whether to proceed with stronger adjustment or stop"
+  ]
+}

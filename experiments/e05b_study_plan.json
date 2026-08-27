@@ -1,0 +1,62 @@
+{
+  "experiment": "E05B Bounded CatBoost Hyperparameter Tuning",
+  "purpose": "Find optimal CatBoost hyperparameters with frozen component weights",
+  "baseline_s05": {
+    "oof_rmse": 20097389.205713525,
+    "catboost_config": {
+      "iterations": 2000,
+      "learning_rate": 0.03,
+      "depth": 6,
+      "native_categorical": true,
+      "allow_writing_files": false,
+      "random_state": 42
+    },
+    "component_weights": {
+      "catboost": 0.302,
+      "ridge": 0.102,
+      "elasticnet": 0.057,
+      "ridge_wr01": 0.539
+    }
+  },
+  "search_space": {
+    "depth": [
+      4,
+      8
+    ],
+    "learning_rate": [
+      0.01,
+      0.1
+    ],
+    "l2_leaf_reg": [
+      1,
+      100
+    ],
+    "random_strength": [
+      0,
+      1.0
+    ],
+    "bagging_temperature": [
+      0,
+      1.0
+    ]
+  },
+  "constraints": [
+    "Component weights frozen (Ridge 0.102, ElasticNet 0.057, WR01 0.539)",
+    "No weight reoptimization",
+    "OOF-only comparison (no LB feedback until final submission)",
+    "Max trials: 50",
+    "Early stopping: patience 10 (no improvement for 10 trials)"
+  ],
+  "success_criteria": {
+    "promotion_threshold": 20047389.205713525,
+    "material_threshold": 20067389.205713525,
+    "minimum_threshold": 20082389.205713525
+  },
+  "expected_search_time": "2-4 hours (50 trials \u00d7 CV)",
+  "decision_rule": {
+    "if_best_rmse >= s05": "Archive E05B; consider tail expansion (S09)",
+    "if_15k_to_30k_gain": "Borderline; run one more confirmation sweep",
+    "if_30k_to_50k_gain": "Strong candidate; generate submission",
+    "if_50k_plus_gain": "Promotion candidate; confirm on test set"
+  }
+}

@@ -1,0 +1,361 @@
+column,category,count,frequency_pct,rare_count_le_5,rare_frequency_lt_1pct
+City, Chennai,1,0.028628685943315198,True,True
+City, Delhi,1,0.028628685943315198,True,True
+City, Pune,1,0.028628685943315198,True,True
+City, ariyalur,1,0.028628685943315198,True,True
+City, mumbai,1,0.028628685943315198,True,True
+City,AM,1,0.028628685943315198,True,True
+City,Ahmedabad ,1,0.028628685943315198,True,True
+City,Allahabad,1,0.028628685943315198,True,True
+City,Alwar,1,0.028628685943315198,True,True
+City,Asansol,1,0.028628685943315198,True,True
+City,Australia,1,0.028628685943315198,True,True
+City,BAngalore,1,0.028628685943315198,True,True
+City,BHOPAL,1,0.028628685943315198,True,True
+City,BHUBANESWAR,1,0.028628685943315198,True,True
+City,Baddi HP,1,0.028628685943315198,True,True
+City,Bahadurgarh,1,0.028628685943315198,True,True
+City,Banagalore,1,0.028628685943315198,True,True
+City,Banglore ,1,0.028628685943315198,True,True
+City,Bankura,1,0.028628685943315198,True,True
+City,Bareli,1,0.028628685943315198,True,True
+City,Baroda,1,0.028628685943315198,True,True
+City,Bathinda,1,0.028628685943315198,True,True
+City,Bellary,1,0.028628685943315198,True,True
+City,Bhagalpur,1,0.028628685943315198,True,True
+City,Bharuch,1,0.028628685943315198,True,True
+City,Bhilai,1,0.028628685943315198,True,True
+City,Bhiwadi,1,0.028628685943315198,True,True
+City,Bhopal ,1,0.028628685943315198,True,True
+City,Bhubaneswar ,1,0.028628685943315198,True,True
+City,Bikaner,1,0.028628685943315198,True,True
+City,Bulandshahar,1,0.028628685943315198,True,True
+City,Bundi,1,0.028628685943315198,True,True
+City,Burdwan,1,0.028628685943315198,True,True
+City,CHEYYAR,1,0.028628685943315198,True,True
+City,Calicut,1,0.028628685943315198,True,True
+City,Chandigarh ,1,0.028628685943315198,True,True
+City,Chennai & Mumbai,1,0.028628685943315198,True,True
+City,"Chennai, Bangalore",1,0.028628685943315198,True,True
+City,DELHI,1,0.028628685943315198,True,True
+City,Daman and Diu,1,0.028628685943315198,True,True
+City,Delhi/NCR,1,0.028628685943315198,True,True
+City,Dharamshala,1,0.028628685943315198,True,True
+City,Dharmapuri,1,0.028628685943315198,True,True
+City,Dharuhera,1,0.028628685943315198,True,True
+City,Durgapur,1,0.028628685943315198,True,True
+City,Ernakulam,1,0.028628685943315198,True,True
+City,GREATER NOIDA,1,0.028628685943315198,True,True
+City,GURGOAN,1,0.028628685943315198,True,True
+City,Gagret,1,0.028628685943315198,True,True
+City,Gajiabaad,1,0.028628685943315198,True,True
+City,Gandhinagar ,1,0.028628685943315198,True,True
+City,Ganjam,1,0.028628685943315198,True,True
+City,Gaziabaad,1,0.028628685943315198,True,True
+City,Gonda,1,0.028628685943315198,True,True
+City,Greater NOIDA,1,0.028628685943315198,True,True
+City,Greater noida,1,0.028628685943315198,True,True
+City,Gulbarga,1,0.028628685943315198,True,True
+City,Gurga,1,0.028628685943315198,True,True
+City,Gwalior,1,0.028628685943315198,True,True
+City,Hissar,1,0.028628685943315198,True,True
+City,Hospete,1,0.028628685943315198,True,True
+City,Howrah,1,0.028628685943315198,True,True
+City,Hubli,1,0.028628685943315198,True,True
+City,"Indirapuram, Ghaziabad",1,0.028628685943315198,True,True
+City,Jagdalpur,1,0.028628685943315198,True,True
+City,Jaipur ,1,0.028628685943315198,True,True
+City,Jalandhar,1,0.028628685943315198,True,True
+City,Jammu,1,0.028628685943315198,True,True
+City,Jamnagar,1,0.028628685943315198,True,True
+City,Jaspur,1,0.028628685943315198,True,True
+City,Jhajjar,1,0.028628685943315198,True,True
+City,Jhansi,1,0.028628685943315198,True,True
+City,Joshimath,1,0.028628685943315198,True,True
+City,Jowai,1,0.028628685943315198,True,True
+City,KANPUR,1,0.028628685943315198,True,True
+City,KOTA,1,0.028628685943315198,True,True
+City,Kanpur ,1,0.028628685943315198,True,True
+City,Karnal,1,0.028628685943315198,True,True
+City,Khopoli,1,0.028628685943315198,True,True
+City,"Kochi/Cochin, Chennai and Coimbatore",1,0.028628685943315198,True,True
+City,Kolkata ,1,0.028628685943315198,True,True
+City,Kolkata`,1,0.028628685943315198,True,True
+City,Kota,1,0.028628685943315198,True,True
+City,Kurnool,1,0.028628685943315198,True,True
+City,LONDON,1,0.028628685943315198,True,True
+City,Lucknow ,1,0.028628685943315198,True,True
+City,MUMBAI,1,0.028628685943315198,True,True
+City,Madurai ,1,0.028628685943315198,True,True
+City,Maharajganj,1,0.028628685943315198,True,True
+City,Manesar,1,0.028628685943315198,True,True
+City,Meerut,1,0.028628685943315198,True,True
+City,"Mettur, Tamil Nadu ",1,0.028628685943315198,True,True
+City,Miryalaguda,1,0.028628685943315198,True,True
+City,Muvattupuzha,1,0.028628685943315198,True,True
+City,Muzaffarnagar,1,0.028628685943315198,True,True
+City,Muzaffarpur,1,0.028628685943315198,True,True
+City,NAVI MUMBAI,1,0.028628685943315198,True,True
+City,Nagari,1,0.028628685943315198,True,True
+City,Nanded,1,0.028628685943315198,True,True
+City,"Navi Mumbai , Hyderabad",1,0.028628685943315198,True,True
+City,Navi mumbai,1,0.028628685943315198,True,True
+City,Nellore,1,0.028628685943315198,True,True
+City,New Delhi ,1,0.028628685943315198,True,True
+City,New delhi,1,0.028628685943315198,True,True
+City,Nouda,1,0.028628685943315198,True,True
+City,Ongole,1,0.028628685943315198,True,True
+City,PATNA,1,0.028628685943315198,True,True
+City,PILANI,1,0.028628685943315198,True,True
+City,Panchkula ,1,0.028628685943315198,True,True
+City,Punchkula,1,0.028628685943315198,True,True
+City,RAS AL KHAIMAH,1,0.028628685943315198,True,True
+City,Raigarh,1,0.028628685943315198,True,True
+City,Rajasthan,1,0.028628685943315198,True,True
+City,Rajkot,1,0.028628685943315198,True,True
+City,Ranchi ,1,0.028628685943315198,True,True
+City,Ratnagiri,1,0.028628685943315198,True,True
+City,"Rayagada, Odisha",1,0.028628685943315198,True,True
+City,Rewari,1,0.028628685943315198,True,True
+City,Rohtak,1,0.028628685943315198,True,True
+City,Roorkee,1,0.028628685943315198,True,True
+City,"SADULPUR,RAJGARH,DISTT-CHURU,RAJASTHAN",1,0.028628685943315198,True,True
+City,SHAHDOL,1,0.028628685943315198,True,True
+City,Sahibabad,1,0.028628685943315198,True,True
+City,Salem,1,0.028628685943315198,True,True
+City,Sambalpur,1,0.028628685943315198,True,True
+City,Shahdol,1,0.028628685943315198,True,True
+City,Shimla,1,0.028628685943315198,True,True
+City,Siliguri,1,0.028628685943315198,True,True
+City,Siliguri ,1,0.028628685943315198,True,True
+City,Surat,1,0.028628685943315198,True,True
+City,THANE,1,0.028628685943315198,True,True
+City,TRIVANDRUM,1,0.028628685943315198,True,True
+City,"Technopark, Trivandrum",1,0.028628685943315198,True,True
+City,Tirunelvelli,1,0.028628685943315198,True,True
+City,Tirupati,1,0.028628685943315198,True,True
+City,Tornagallu,1,0.028628685943315198,True,True
+City,Trichur,1,0.028628685943315198,True,True
+City,Trivandrum ,1,0.028628685943315198,True,True
+City,Una,1,0.028628685943315198,True,True
+City,VIZAG,1,0.028628685943315198,True,True
+City,Vandavasi,1,0.028628685943315198,True,True
+City,Varanasi,1,0.028628685943315198,True,True
+City,Vizag,1,0.028628685943315198,True,True
+City,ahmedabad,1,0.028628685943315198,True,True
+City,angul,1,0.028628685943315198,True,True
+City,bangalore ,1,0.028628685943315198,True,True
+City,bihar,1,0.028628685943315198,True,True
+City,chandigarh,1,0.028628685943315198,True,True
+City,chennai ,1,0.028628685943315198,True,True
+City,coimbatore,1,0.028628685943315198,True,True
+City,ghaziabad,1,0.028628685943315198,True,True
+City,gurgoan,1,0.028628685943315198,True,True
+City,hderabad,1,0.028628685943315198,True,True
+City,hyderabad ,1,0.028628685943315198,True,True
+City,hyderabad(bhadurpally),1,0.028628685943315198,True,True
+City,india,1,0.028628685943315198,True,True
+City,indore,1,0.028628685943315198,True,True
+City,jamnagar,1,0.028628685943315198,True,True
+City,kakinada,1,0.028628685943315198,True,True
+City,kala amb ,1,0.028628685943315198,True,True
+City,keral,1,0.028628685943315198,True,True
+City,kharagpur,1,0.028628685943315198,True,True
+City,kolhapur,1,0.028628685943315198,True,True
+City,"kudankulam ,tarapur",1,0.028628685943315198,True,True
+City,manesar,1,0.028628685943315198,True,True
+City,meerut,1,0.028628685943315198,True,True
+City,mumbai ,1,0.028628685943315198,True,True
+City,muzzafarpur,1,0.028628685943315198,True,True
+City,ncr,1,0.028628685943315198,True,True
+City,new delhi - jaisalmer,1,0.028628685943315198,True,True
+City,noida ,1,0.028628685943315198,True,True
+City,orissa,1,0.028628685943315198,True,True
+City,patna,1,0.028628685943315198,True,True
+City,pondi,1,0.028628685943315198,True,True
+City,pondy,1,0.028628685943315198,True,True
+City,pune ,1,0.028628685943315198,True,True
+City,punr,1,0.028628685943315198,True,True
+City,raipur,1,0.028628685943315198,True,True
+City,singaruli,1,0.028628685943315198,True,True
+City,sonepat,1,0.028628685943315198,True,True
+City,thane,1,0.028628685943315198,True,True
+City,vapi,1,0.028628685943315198,True,True
+City,vizag,1,0.028628685943315198,True,True
+City,vsakhapttnam,1,0.028628685943315198,True,True
+City,Agra,2,0.057257371886630395,True,True
+City,Ahmednagar,2,0.057257371886630395,True,True
+City,Ambala,2,0.057257371886630395,True,True
+City,Beawar,2,0.057257371886630395,True,True
+City,Belgaum,2,0.057257371886630395,True,True
+City,Bengaluru,2,0.057257371886630395,True,True
+City,Bilaspur,2,0.057257371886630395,True,True
+City,Chandrapur,2,0.057257371886630395,True,True
+City,Dhanbad,2,0.057257371886630395,True,True
+City,GURGAON,2,0.057257371886630395,True,True
+City,Gandhi Nagar,2,0.057257371886630395,True,True
+City,Gandhinagar,2,0.057257371886630395,True,True
+City,Gurgoan,2,0.057257371886630395,True,True
+City,Jamshedpur,2,0.057257371886630395,True,True
+City,Kochi,2,0.057257371886630395,True,True
+City,LUCKNOW,2,0.057257371886630395,True,True
+City,Madurai,2,0.057257371886630395,True,True
+City,Mumbai ,2,0.057257371886630395,True,True
+City,Mysore ,2,0.057257371886630395,True,True
+City,Nagpur ,2,0.057257371886630395,True,True
+City,Nalagarh,2,0.057257371886630395,True,True
+City,Neemrana,2,0.057257371886630395,True,True
+City,Noida ,2,0.057257371886630395,True,True
+City,Panchkula,2,0.057257371886630395,True,True
+City,Pantnagar,2,0.057257371886630395,True,True
+City,Raipur,2,0.057257371886630395,True,True
+City,Ranchi,2,0.057257371886630395,True,True
+City,Rudrapur,2,0.057257371886630395,True,True
+City,Secunderabad,2,0.057257371886630395,True,True
+City,Sonipat,2,0.057257371886630395,True,True
+City,Udaipur,2,0.057257371886630395,True,True
+City,Unnao,2,0.057257371886630395,True,True
+City,Vadodara,2,0.057257371886630395,True,True
+City,Vijayawada,2,0.057257371886630395,True,True
+City,bhubaneswar,2,0.057257371886630395,True,True
+City,dehradun,2,0.057257371886630395,True,True
+City,lucknow,2,0.057257371886630395,True,True
+City,mysore,2,0.057257371886630395,True,True
+City,trivandrum,2,0.057257371886630395,True,True
+City,udaipur,2,0.057257371886630395,True,True
+City,Aurangabad,3,0.08588605782994561,True,True
+City,CHENNAI,3,0.08588605782994561,True,True
+City,Dubai,3,0.08588605782994561,True,True
+City,Haridwar,3,0.08588605782994561,True,True
+City,Ludhiana,3,0.08588605782994561,True,True
+City,Nashik,3,0.08588605782994561,True,True
+City,Tirupathi,3,0.08588605782994561,True,True
+City,banglore,3,0.08588605782994561,True,True
+City,bengaluru,3,0.08588605782994561,True,True
+City,mumbai,3,0.08588605782994561,True,True
+City,new delhi,3,0.08588605782994561,True,True
+City,BANGALORE,4,0.11451474377326079,True,True
+City,Bhubneshwar,4,0.11451474377326079,True,True
+City,Jodhpur,4,0.11451474377326079,True,True
+City,Nasikcity,4,0.11451474377326079,True,True
+City,PUNE,4,0.11451474377326079,True,True
+City,Patna,4,0.11451474377326079,True,True
+City,Pune ,4,0.11451474377326079,True,True
+City,Thane,4,0.11451474377326079,True,True
+City,Gurgaon ,5,0.143143429716576,True,True
+City,Kanpur,5,0.143143429716576,True,True
+City,Nagpur,5,0.143143429716576,True,True
+City,Pondicherry,5,0.143143429716576,True,True
+City,Trichy,5,0.143143429716576,True,True
+City,Trivandrum,5,0.143143429716576,True,True
+City,jaipur,5,0.143143429716576,True,True
+City,HYDERABAD,6,0.17177211565989123,False,True
+City,NOIDA,6,0.17177211565989123,False,True
+City,delhi,6,0.17177211565989123,False,True
+City,Banglore,7,0.2004008016032064,False,True
+City,Bhubaneshwar,7,0.2004008016032064,False,True
+City,Chennai ,7,0.2004008016032064,False,True
+City,Dehradun,7,0.2004008016032064,False,True
+City,Jabalpur,7,0.2004008016032064,False,True
+City,KOLKATA,7,0.2004008016032064,False,True
+City,Thiruvananthapuram,7,0.2004008016032064,False,True
+City,Visakhapatnam,7,0.2004008016032064,False,True
+City,Hyderabad ,9,0.2576581734898368,False,True
+City,Delhi,10,0.286286859433152,False,True
+City,Mangalore,10,0.286286859433152,False,True
+City,gurgaon,10,0.286286859433152,False,True
+City,kolkata,10,0.286286859433152,False,True
+City,mohali,10,0.286286859433152,False,True
+City,Bangalore ,11,0.31491554537646727,False,True
+City,Kochi/Cochin,12,0.34354423131978246,False,True
+City,noida,12,0.34354423131978246,False,True
+City,Ahmedabad,14,0.4008016032064128,False,True
+City,hyderabad,14,0.4008016032064128,False,True
+City,Bhopal,15,0.42943028914972803,False,True
+City,Ghaziabad,15,0.42943028914972803,False,True
+City,bangalore,15,0.42943028914972803,False,True
+City,Coimbatore,16,0.45805897509304316,False,True
+City,Faridabad,16,0.45805897509304316,False,True
+City,Bhubaneswar,20,0.572573718866304,False,True
+City,Chandigarh,21,0.6012024048096193,False,True
+City,Indore,21,0.6012024048096193,False,True
+City,Navi Mumbai,22,0.6298310907529345,False,True
+City,pune,23,0.6584597766962497,False,True
+City,Greater Noida,24,0.6870884626395649,False,True
+City,chennai,27,0.7729745204695104,False,True
+City,Lucknow,28,0.8016032064128256,False,True
+City,Mysore,32,0.9161179501860863,False,True
+City,Jaipur,36,1.030632693959347,False,False
+City,Kolkata,88,2.519324363011738,False,False
+City,Mumbai,90,2.5765817348983684,False,False
+City,Gurgaon,174,4.9813913541368455,False,False
+City,New Delhi,176,5.038648726023476,False,False
+City,Chennai,244,6.98539937016891,False,False
+City,Pune,262,7.500715717148583,False,False
+City,Hyderabad,295,8.445462353277984,False,False
+City,Noida,324,9.275694245634124,False,False
+City,-1,396,11.336959633552821,False,False
+City,Bangalore,553,15.831663326653306,False,False
+Cuisine,"nigerian,cajun",24,0.6870884626395649,False,True
+Cuisine,"british,belgian",40,1.145147437732608,False,False
+Cuisine,"hawaiian,latvian",46,1.3169195533924993,False,False
+Cuisine,"algerian,algerian",67,1.9181219582021185,False,False
+Cuisine,"cuban,british",81,2.318923561408531,False,False
+Cuisine,"algerian,korean",83,2.376180933295162,False,False
+Cuisine,"irish,belgian",85,2.433438305181792,False,False
+Cuisine,"swedish,greek",92,2.6338391067849987,False,False
+Cuisine,"peruvian,cuban",115,3.2922988834812483,False,False
+Cuisine,"polish,jewish",117,3.349556255367878,False,False
+Cuisine,"turkish,sapnish",147,4.208416833667335,False,False
+Cuisine,"algerian,belgian",155,4.437446321213856,False,False
+Cuisine,"chinese,salvadorian",159,4.551961064987117,False,False
+Cuisine,"japanese,thai",204,5.840251932436301,False,False
+Cuisine,"turkish,nigerian",225,6.44145433724592,False,False
+Cuisine,"british,japanese",271,7.7583738906384205,False,False
+Cuisine,"indian,irish",273,7.8156312625250495,False,False
+Cuisine,"tibetan,italian",278,7.958774692241626,False,False
+Cuisine,"welsh,thai",345,9.876896650443745,False,False
+Cuisine,"tibetan,greek",686,19.639278557114228,False,False
+Endorsed By,Local Celebrity,32,0.9161179501860863,False,True
+Endorsed By,Tier A Celebrity,1500,42.9430289149728,False,False
+Endorsed By,Not Specific,1961,56.14085313484111,False,False
+Restaurant Location,Near Business Hub,835,23.904952762668195,False,False
+Restaurant Location,Near Party Hub,2658,76.0950472373318,False,False
+Restaurant Theme,Ambiance,1,0.028628685943315198,True,True
+Restaurant Theme,Bakery,1,0.028628685943315198,True,True
+Restaurant Theme,Cinnamon,1,0.028628685943315198,True,True
+Restaurant Theme,Flavors,1,0.028628685943315198,True,True
+Restaurant Theme,Grand,1,0.028628685943315198,True,True
+Restaurant Theme,Italica,1,0.028628685943315198,True,True
+Restaurant Theme,LaCuisine,1,0.028628685943315198,True,True
+Restaurant Theme,Piquant,1,0.028628685943315198,True,True
+Restaurant Theme,Sage,1,0.028628685943315198,True,True
+Restaurant Theme,Spoon,1,0.028628685943315198,True,True
+Restaurant Theme,Bettaso,2,0.057257371886630395,True,True
+Restaurant Theme,Cafepro,2,0.057257371886630395,True,True
+Restaurant Theme,Resca,2,0.057257371886630395,True,True
+Restaurant Theme,Savory,2,0.057257371886630395,True,True
+Restaurant Theme,Benedicta,3,0.08588605782994561,True,True
+Restaurant Theme,Picante,3,0.08588605782994561,True,True
+Restaurant Theme,Umami,3,0.08588605782994561,True,True
+Restaurant Theme,Carbone,4,0.11451474377326079,True,True
+Restaurant Theme,Marco,4,0.11451474377326079,True,True
+Restaurant Theme,Petit,4,0.11451474377326079,True,True
+Restaurant Theme,TheGem,6,0.17177211565989123,False,True
+Restaurant Theme,Mise En,7,0.2004008016032064,False,True
+Restaurant Theme,Downtown,10,0.286286859433152,False,True
+Restaurant Theme,Moonrise,10,0.286286859433152,False,True
+Restaurant Theme,Belise,14,0.4008016032064128,False,True
+Restaurant Theme,English,19,0.5439450329229888,False,True
+Restaurant Theme,Molino,22,0.6298310907529345,False,True
+Restaurant Theme,Delicio,23,0.6584597766962497,False,True
+Restaurant Theme,Chinese,74,2.118522759805325,False,False
+Restaurant Theme,Parsi,103,2.948754652161466,False,False
+Restaurant Theme,Nature,179,5.124534783853421,False,False
+Restaurant Theme,90's,584,16.719152590896076,False,False
+Restaurant Theme,Greek,1030,29.48754652161466,False,False
+Restaurant Theme,Arabian,1373,39.30718580017177,False,False
+Restaurant Type,Buffet/Family Restaurant,1,0.028628685943315198,True,True
+Restaurant Type,Gastro Bar,45,1.2882908674491842,False,False
+Restaurant Type,Caffee,212,6.069281419982823,False,False
+Restaurant Type,Bar,3235,92.61379902662468,False,False

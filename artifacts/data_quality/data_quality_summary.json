@@ -1,0 +1,107 @@
+{
+  "report_version": 1,
+  "raw_data_unchanged": true,
+  "environment": {
+    "python_version": "3.12.0",
+    "pandas_version": "2.2.2"
+  },
+  "source_files": {
+    "train": {
+      "name": "train.csv",
+      "sha256": "ec40ebda74ba0bfbfe1af4417a4266a70eadf6e595500e99e5435e7bdc7ee51f"
+    },
+    "test": {
+      "name": "test.csv",
+      "sha256": "ee4137566adb1c0ce356a8c370e7b8a22f681bde492068efe11346d8d44b4f4d"
+    }
+  },
+  "train": {
+    "rows": 3493,
+    "columns": 34
+  },
+  "test": {
+    "rows": 500,
+    "columns": 33
+  },
+  "target": "Annual Turnover",
+  "candidate_predictor_count": 32,
+  "categorical_detection": "pandas object/category/string dtypes excluding configured date columns",
+  "thresholds": {
+    "rare_max_count": 5,
+    "rare_max_fraction": 0.01,
+    "possible_misspelling_similarity": 0.9
+  },
+  "train_test_schema_differences": [
+    {
+      "column": "Ambience",
+      "in_train": true,
+      "in_test": true,
+      "train_dtype": "float64",
+      "test_dtype": "int64",
+      "dtype_match": false
+    },
+    {
+      "column": "Annual Turnover",
+      "in_train": true,
+      "in_test": false,
+      "train_dtype": "int64",
+      "test_dtype": null,
+      "dtype_match": false
+    },
+    {
+      "column": "Endoresed By",
+      "in_train": false,
+      "in_test": true,
+      "train_dtype": null,
+      "test_dtype": "object",
+      "dtype_match": false
+    },
+    {
+      "column": "Endorsed By",
+      "in_train": true,
+      "in_test": false,
+      "train_dtype": "object",
+      "test_dtype": null,
+      "dtype_match": false
+    },
+    {
+      "column": "Resturant Tier",
+      "in_train": true,
+      "in_test": true,
+      "train_dtype": "float64",
+      "test_dtype": "int64",
+      "dtype_match": false
+    }
+  ],
+  "duplicates": {
+    "full_row_duplicates": 0,
+    "duplicates_excluding_identifier": 0,
+    "duplicate_predictor_vectors": 0,
+    "duplicate_identifiers": 0
+  },
+  "identifier_diagnostics": {
+    "identifier": "Registration Number",
+    "model_status": "excluded",
+    "drop_columns": [
+      "Registration Number"
+    ],
+    "submission_status": "retained_for_submission_only",
+    "train_unique_count": 3493,
+    "test_unique_count": 500,
+    "train_min": 60001,
+    "train_max": 63493,
+    "test_min": 20001,
+    "test_max": 20500,
+    "train_test_overlap_count": 0,
+    "pearson_correlation_with_target": -0.016768468680366914,
+    "spearman_correlation_with_target": -0.021860534760382466,
+    "interpretation": "Diagnostic only; correlation does not justify using the identifier."
+  },
+  "outputs": [
+    "categorical_issues.csv",
+    "categorical_levels.csv",
+    "categorical_summary.csv",
+    "schema_report.csv",
+    "train_test_schema_comparison.csv"
+  ]
+}

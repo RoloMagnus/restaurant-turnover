@@ -1,0 +1,8 @@
+tag,group,n_adjusted,adjustment_per_row,leaderboard_rmse,delta_vs_s05,direction,notes
+S05_CHAMPION_V2_BASE,reference,0,0,12114937.2184766,0.0,none,"Baseline (already submitted, rank 3)"
+S06_TAIL10_DN2P5,probe,10,-2500000,,,down,User to submit and provide LB RMSE
+S07_TAIL10_UP2P5,probe,10,2500000,,,up,User to submit and provide LB RMSE
+S08_TAIL10_UP5M,optional_followup,10,5000000,,,up,Only if clear direction from S06/S07
+S08_TAIL10_DN5M,optional_followup,10,-5000000,,,down,Only if clear direction from S06/S07
+S09_TAIL20_UP2P5,optional_expansion,20,2500000,,,up,Only if S06/S07 clear AND OOF tail bias aligned
+S09_TAIL20_DN2P5,optional_expansion,20,-2500000,,,down,Only if S06/S07 clear AND OOF tail bias aligned

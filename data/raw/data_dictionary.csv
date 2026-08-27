@@ -1,0 +1,35 @@
+column_name,description,dtype,notes
+Registration Number,Unique restaurant identifier,int,primary key
+Annual Turnover,Target variable - restaurant annual turnover,float,target
+Cuisine,Comma-separated list of cuisines served,str,multi-label, needs splitting
+City,City where restaurant is located,str,categorical
+Restaurant Location,Type of area the restaurant is situated in,str,categorical
+Opening Day of Restaurant,Date restaurant opened,date,format dd-mm-yyyy
+Facebook Popularity Quotient,Facebook popularity score,float,numeric
+Endorsed By,Celebrity endorsement tier,str,categorical
+Instagram Popularity Quotient,Instagram popularity score,float,numeric
+Fire Audit,Whether fire audit passed,binary,0/1
+Liquor License Obtained,Whether liquor license obtained,binary,0/1
+Situated in a Multi Complex,Whether located in a multi-complex,binary,0/1
+Dedicated Parking,Whether dedicated parking available,binary,0/1
+Open Sitting Available,Whether open seating available,binary,0/1
+Resturant Tier,Restaurant tier classification,int,ordinal
+Restaurant Type,Type of restaurant,str,categorical
+Restaurant Theme,Theme of restaurant,str,categorical
+Restaurant Zomato Rating,Zomato rating,float,numeric
+Restaurant City Tier,City tier classification,int,ordinal
+Order Wait Time,Rating for order wait time,float,numeric
+Staff Responsivness,Rating for staff responsiveness,float,numeric
+Value for Money,Rating for value for money,float,numeric
+Hygiene Rating,Rating for hygiene,float,numeric
+Food Rating,Rating for food quality,float,numeric
+Overall Restaurant Rating,Overall rating,float,numeric
+Live Music Rating,Rating for live music,float,numeric,has missing values
+Comedy Gigs Rating,Rating for comedy gigs,float,numeric,has missing values
+Value Deals Rating,Rating for value deals,float,numeric,has missing values
+Live Sports Rating,Rating for live sports,float,numeric,has missing values
+Ambience,Ambience rating,float,numeric
+Lively,Liveliness rating,float,numeric
+Service,Service rating,float,numeric
+Comfortablility,Comfort rating,float,numeric
+Privacy,Privacy rating,float,numeric

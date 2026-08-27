@@ -1,0 +1,5 @@
+feature_family,train_match_rate,test_match_rate,exact_match_rate,alias_match_rate,unmatched_count,train_test_coverage_delta
+CENSUS_CITY,0.0,0.0,0.0,0.0,0,0.0
+RBI_STATE,0.0,0.0,0.0,0.0,0,0.0
+TOURISM_STATE,0.0,0.0,0.0,0.0,0,0.0
+GEO_STRUCT,0.0,0.0,0.0,0.0,0,0.0

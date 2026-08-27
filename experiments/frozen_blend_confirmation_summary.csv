@@ -1,0 +1,2 @@
+protocol,seeds,folds_per_seed,mean_fold_rmse,fold_rmse_std,min_fold_rmse,max_fold_rmse,global_frozen_oof_rmse,retraining_performed
+5-fold x 3-seed fixed-OOF confirmation,"17,42,101",5,19837394.91628045,3227666.559959203,15705104.36134747,25310689.196283463,20097389.205713525,False

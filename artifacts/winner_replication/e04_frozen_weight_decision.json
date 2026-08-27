@@ -1,0 +1,23 @@
+{
+  "experiment": "E04 independent frozen-weight WR01 ensemble confirmation",
+  "weights": {
+    "catboost_v1": 0.302,
+    "ridge_v1": 0.102,
+    "elasticnet_v1": 0.057,
+    "ridge_wr01": 0.539
+  },
+  "new_seeds": [
+    7,
+    83,
+    211
+  ],
+  "folds_per_seed": 5,
+  "mean_paired_delta_rmse": -152381.40983193615,
+  "median_paired_delta_rmse": -173047.77533828095,
+  "std_paired_delta_rmse": 59041.92201797886,
+  "all_seeds_improved": true,
+  "promotion_threshold": -100000.0,
+  "promote_to_S02_candidate": true,
+  "oof_weight_optimization_repeated": false,
+  "submission_generated": false
+}

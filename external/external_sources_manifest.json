@@ -1,0 +1,79 @@
+[
+  {
+    "source_name": "Census of India 2011: City population and urban agglomeration tables",
+    "source_url": "https://censusindia.gov.in/",
+    "provider": "Government of India / Census of India",
+    "retrieval_date": "2026-08-26",
+    "reference_year": 2011,
+    "geographic_granularity": "city_and_urban_agglomeration",
+    "variables_used": [
+      "city_population_2011",
+      "city_households_2011",
+      "urban_agglomeration_population",
+      "is_million_plus_city",
+      "is_urban_agglomeration",
+      "population_growth_rate"
+    ],
+    "license_usage_status": "public_government_data",
+    "sha256": "pending_download",
+    "notes": "Official historical city population source; preferred because it matches the restaurant dataset period and does not rely on current market values."
+  },
+  {
+    "source_name": "RBI Handbook of Statistics on Indian States / Economy",
+    "source_url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=21350",
+    "provider": "Reserve Bank of India",
+    "retrieval_date": "2026-08-26",
+    "reference_year": 2011,
+    "geographic_granularity": "state",
+    "variables_used": [
+      "state_population",
+      "state_urban_population",
+      "state_urban_share",
+      "state_population_density",
+      "per_capita_nsdp",
+      "gsdp",
+      "nsdp"
+    ],
+    "license_usage_status": "public_government_data",
+    "sha256": "pending_download",
+    "notes": "Preferred historical state economics for urban income and demographic scaling."
+  },
+  {
+    "source_name": "Ministry of Tourism India: domestic and foreign tourist visits",
+    "source_url": "https://tourism.gov.in/",
+    "provider": "Ministry of Tourism, Government of India",
+    "retrieval_date": "2026-08-26",
+    "reference_year": 2011,
+    "geographic_granularity": "state",
+    "variables_used": [
+      "domestic_tourist_visits",
+      "foreign_tourist_visits",
+      "total_tourist_visits",
+      "tourism_per_capita"
+    ],
+    "license_usage_status": "public_government_data",
+    "sha256": "pending_download",
+    "notes": "Use historical multi-year average when available; no current web scraping is required for the initial E07 scaffold."
+  },
+  {
+    "source_name": "Canonical city geo structure lookup",
+    "source_url": "derived_in_project",
+    "provider": "Project-derived canonical lookup",
+    "retrieval_date": "2026-08-26",
+    "reference_year": 2011,
+    "geographic_granularity": "city_state",
+    "variables_used": [
+      "latitude",
+      "longitude",
+      "state",
+      "is_state_capital",
+      "is_national_capital_region",
+      "coastal_flag",
+      "metro_flag",
+      "million_plus_city_flag"
+    ],
+    "license_usage_status": "internal_project_derived",
+    "sha256": "n_a",
+    "notes": "Target-free city structure lookup used only if it can be reconciled to official city names without inventing values."
+  }
+]

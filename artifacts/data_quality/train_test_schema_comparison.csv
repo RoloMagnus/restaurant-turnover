@@ -1,0 +1,36 @@
+column,in_train,in_test,train_dtype,test_dtype,dtype_match
+Ambience,True,True,float64,int64,False
+Annual Turnover,True,False,int64,,False
+City,True,True,object,object,True
+Comedy Gigs Rating,True,True,float64,float64,True
+Comfortablility,True,True,int64,int64,True
+Cuisine,True,True,object,object,True
+Dedicated Parking,True,True,int64,int64,True
+Endoresed By,False,True,,object,False
+Endorsed By,True,False,object,,False
+Facebook Popularity Quotient,True,True,float64,float64,True
+Fire Audit,True,True,int64,int64,True
+Food Rating,True,True,int64,int64,True
+Hygiene Rating,True,True,int64,int64,True
+Instagram Popularity Quotient,True,True,float64,float64,True
+Liquor License Obtained,True,True,int64,int64,True
+Live Music Rating,True,True,float64,float64,True
+Live Sports Rating,True,True,float64,float64,True
+Lively,True,True,int64,int64,True
+Open Sitting Available,True,True,int64,int64,True
+Opening Day of Restaurant,True,True,object,object,True
+Order Wait Time,True,True,int64,int64,True
+Overall Restaurant Rating,True,True,float64,float64,True
+Privacy,True,True,int64,int64,True
+Registration Number,True,True,int64,int64,True
+Restaurant City Tier,True,True,int64,int64,True
+Restaurant Location,True,True,object,object,True
+Restaurant Theme,True,True,object,object,True
+Restaurant Type,True,True,object,object,True
+Restaurant Zomato Rating,True,True,int64,int64,True
+Resturant Tier,True,True,float64,int64,False
+Service,True,True,int64,int64,True
+Situated in a Multi Complex,True,True,int64,int64,True
+Staff Responsivness,True,True,int64,int64,True
+Value Deals Rating,True,True,float64,float64,True
+Value for Money,True,True,int64,int64,True

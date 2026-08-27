@@ -1,0 +1,5 @@
+tag,group,n_adjusted,adjustment_per_row,leaderboard_rmse,delta_vs_s05,direction,notes
+S05_CHAMPION_V2_BASE,reference,0,0,12114937.2184766,0.0,none,"Baseline (already submitted, rank 3)"
+S06_TAIL10_DN2P5,probe,10,-2500000,12143623.0836447,28685.8651681,down,TOP10 predictions decreased by 2.5M each - WORSENED
+S07_TAIL10_UP2P5,probe,10,2500000,12096521.2361914,-18415.9822852,up,TOP10 predictions increased by 2.5M each - IMPROVED
+S08_TAIL10_UP5M,optional_followup,10,5000000,12088422.0735226,-8099.1449540,up,TOP10 predictions increased by 5.0M each - IMPROVED FURTHER

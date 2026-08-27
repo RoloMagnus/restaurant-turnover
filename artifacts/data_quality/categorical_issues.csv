@@ -1,0 +1,119 @@
+column,issue_type,value_a,value_b,similarity
+City,case_variant_group,"[""Ahmedabad"", ""ahmedabad""]",ahmedabad,1.0
+City,case_variant_group,"[""BANGALORE"", ""BAngalore"", ""Bangalore"", ""bangalore""]",bangalore,1.0
+City,case_variant_group,"[""BHOPAL"", ""Bhopal""]",bhopal,1.0
+City,case_variant_group,"[""BHUBANESWAR"", ""Bhubaneswar"", ""bhubaneswar""]",bhubaneswar,1.0
+City,case_variant_group,"[""Banglore"", ""banglore""]",banglore,1.0
+City,case_variant_group,"[""Bengaluru"", ""bengaluru""]",bengaluru,1.0
+City,case_variant_group,"[""CHENNAI"", ""Chennai"", ""chennai""]",chennai,1.0
+City,case_variant_group,"[""Chandigarh"", ""chandigarh""]",chandigarh,1.0
+City,case_variant_group,"[""Coimbatore"", ""coimbatore""]",coimbatore,1.0
+City,case_variant_group,"[""DELHI"", ""Delhi"", ""delhi""]",delhi,1.0
+City,case_variant_group,"[""Dehradun"", ""dehradun""]",dehradun,1.0
+City,case_variant_group,"[""GREATER NOIDA"", ""Greater NOIDA"", ""Greater Noida"", ""Greater noida""]",greater noida,1.0
+City,case_variant_group,"[""GURGAON"", ""Gurgaon"", ""gurgaon""]",gurgaon,1.0
+City,case_variant_group,"[""GURGOAN"", ""Gurgoan"", ""gurgoan""]",gurgoan,1.0
+City,case_variant_group,"[""Ghaziabad"", ""ghaziabad""]",ghaziabad,1.0
+City,case_variant_group,"[""HYDERABAD"", ""Hyderabad"", ""hyderabad""]",hyderabad,1.0
+City,case_variant_group,"[""Indore"", ""indore""]",indore,1.0
+City,case_variant_group,"[""Jaipur"", ""jaipur""]",jaipur,1.0
+City,case_variant_group,"[""Jamnagar"", ""jamnagar""]",jamnagar,1.0
+City,case_variant_group,"[""KANPUR"", ""Kanpur""]",kanpur,1.0
+City,case_variant_group,"[""KOLKATA"", ""Kolkata"", ""kolkata""]",kolkata,1.0
+City,case_variant_group,"[""KOTA"", ""Kota""]",kota,1.0
+City,case_variant_group,"[""LUCKNOW"", ""Lucknow"", ""lucknow""]",lucknow,1.0
+City,case_variant_group,"[""MUMBAI"", ""Mumbai"", ""mumbai""]",mumbai,1.0
+City,case_variant_group,"[""Manesar"", ""manesar""]",manesar,1.0
+City,case_variant_group,"[""Meerut"", ""meerut""]",meerut,1.0
+City,case_variant_group,"[""Mysore"", ""mysore""]",mysore,1.0
+City,case_variant_group,"[""NAVI MUMBAI"", ""Navi Mumbai"", ""Navi mumbai""]",navi mumbai,1.0
+City,case_variant_group,"[""NOIDA"", ""Noida"", ""noida""]",noida,1.0
+City,case_variant_group,"[""New Delhi"", ""New delhi"", ""new delhi""]",new delhi,1.0
+City,case_variant_group,"[""PATNA"", ""Patna"", ""patna""]",patna,1.0
+City,case_variant_group,"[""PUNE"", ""Pune"", ""pune""]",pune,1.0
+City,case_variant_group,"[""Raipur"", ""raipur""]",raipur,1.0
+City,case_variant_group,"[""SHAHDOL"", ""Shahdol""]",shahdol,1.0
+City,case_variant_group,"[""THANE"", ""Thane"", ""thane""]",thane,1.0
+City,case_variant_group,"[""TRIVANDRUM"", ""Trivandrum"", ""trivandrum""]",trivandrum,1.0
+City,case_variant_group,"[""Udaipur"", ""udaipur""]",udaipur,1.0
+City,case_variant_group,"[""VIZAG"", ""Vizag"", ""vizag""]",vizag,1.0
+City,possible_misspelling,BANGALORE,Banglore,0.9411764705882353
+City,possible_misspelling,BHUBANESWAR,Bhubneshwar,0.9090909090909091
+City,possible_misspelling,Banagalore,BANGALORE,0.9473684210526315
+City,possible_misspelling,Bhubaneshwar,BHUBANESWAR,0.9565217391304348
+City,possible_misspelling,Bhubaneshwar,Bhubneshwar,0.9565217391304348
+City,possible_misspelling,Gandhi Nagar,Gandhinagar,0.9565217391304348
+City,possible_misspelling,KOLKATA,Kolkata`,0.9333333333333333
+City,possible_misspelling,Muzaffarpur,muzzafarpur,0.9090909090909091
+City,possible_misspelling,Tirupathi,Tirupati,0.9411764705882353
+City,possible_misspelling,hderabad,HYDERABAD,0.9411764705882353
+City,whitespace_variant, Chennai,Chennai,1.0
+City,whitespace_variant, Delhi,Delhi,1.0
+City,whitespace_variant, Pune,Pune,1.0
+City,whitespace_variant, ariyalur,ariyalur,1.0
+City,whitespace_variant, mumbai,mumbai,1.0
+City,whitespace_variant,Ahmedabad ,Ahmedabad,1.0
+City,whitespace_variant,Bangalore ,Bangalore,1.0
+City,whitespace_variant,Banglore ,Banglore,1.0
+City,whitespace_variant,Bhopal ,Bhopal,1.0
+City,whitespace_variant,Bhubaneswar ,Bhubaneswar,1.0
+City,whitespace_variant,Chandigarh ,Chandigarh,1.0
+City,whitespace_variant,Chennai ,Chennai,1.0
+City,whitespace_variant,Gandhinagar ,Gandhinagar,1.0
+City,whitespace_variant,Gurgaon ,Gurgaon,1.0
+City,whitespace_variant,Hyderabad ,Hyderabad,1.0
+City,whitespace_variant,Jaipur ,Jaipur,1.0
+City,whitespace_variant,Kanpur ,Kanpur,1.0
+City,whitespace_variant,Kolkata ,Kolkata,1.0
+City,whitespace_variant,Lucknow ,Lucknow,1.0
+City,whitespace_variant,Madurai ,Madurai,1.0
+City,whitespace_variant,"Mettur, Tamil Nadu ","Mettur, Tamil Nadu",1.0
+City,whitespace_variant,Mumbai ,Mumbai,1.0
+City,whitespace_variant,Mysore ,Mysore,1.0
+City,whitespace_variant,Nagpur ,Nagpur,1.0
+City,whitespace_variant,New Delhi ,New Delhi,1.0
+City,whitespace_variant,Noida ,Noida,1.0
+City,whitespace_variant,Panchkula ,Panchkula,1.0
+City,whitespace_variant,Pune ,Pune,1.0
+City,whitespace_variant,Ranchi ,Ranchi,1.0
+City,whitespace_variant,Siliguri ,Siliguri,1.0
+City,whitespace_variant,Trivandrum ,Trivandrum,1.0
+City,whitespace_variant,bangalore ,bangalore,1.0
+City,whitespace_variant,chennai ,chennai,1.0
+City,whitespace_variant,hyderabad ,hyderabad,1.0
+City,whitespace_variant,kala amb ,kala amb,1.0
+City,whitespace_variant,mumbai ,mumbai,1.0
+City,whitespace_variant,noida ,noida,1.0
+City,whitespace_variant,pune ,pune,1.0
+City,whitespace_variant_group,"["" Chennai"", ""Chennai"", ""Chennai ""]",Chennai,1.0
+City,whitespace_variant_group,"["" Delhi"", ""Delhi""]",Delhi,1.0
+City,whitespace_variant_group,"["" Pune"", ""Pune"", ""Pune ""]",Pune,1.0
+City,whitespace_variant_group,"["" mumbai"", ""mumbai"", ""mumbai ""]",mumbai,1.0
+City,whitespace_variant_group,"[""Ahmedabad"", ""Ahmedabad ""]",Ahmedabad,1.0
+City,whitespace_variant_group,"[""Bangalore"", ""Bangalore ""]",Bangalore,1.0
+City,whitespace_variant_group,"[""Banglore"", ""Banglore ""]",Banglore,1.0
+City,whitespace_variant_group,"[""Bhopal"", ""Bhopal ""]",Bhopal,1.0
+City,whitespace_variant_group,"[""Bhubaneswar"", ""Bhubaneswar ""]",Bhubaneswar,1.0
+City,whitespace_variant_group,"[""Chandigarh"", ""Chandigarh ""]",Chandigarh,1.0
+City,whitespace_variant_group,"[""Gandhinagar"", ""Gandhinagar ""]",Gandhinagar,1.0
+City,whitespace_variant_group,"[""Gurgaon"", ""Gurgaon ""]",Gurgaon,1.0
+City,whitespace_variant_group,"[""Hyderabad"", ""Hyderabad ""]",Hyderabad,1.0
+City,whitespace_variant_group,"[""Jaipur"", ""Jaipur ""]",Jaipur,1.0
+City,whitespace_variant_group,"[""Kanpur"", ""Kanpur ""]",Kanpur,1.0
+City,whitespace_variant_group,"[""Kolkata"", ""Kolkata ""]",Kolkata,1.0
+City,whitespace_variant_group,"[""Lucknow"", ""Lucknow ""]",Lucknow,1.0
+City,whitespace_variant_group,"[""Madurai"", ""Madurai ""]",Madurai,1.0
+City,whitespace_variant_group,"[""Mumbai"", ""Mumbai ""]",Mumbai,1.0
+City,whitespace_variant_group,"[""Mysore"", ""Mysore ""]",Mysore,1.0
+City,whitespace_variant_group,"[""Nagpur"", ""Nagpur ""]",Nagpur,1.0
+City,whitespace_variant_group,"[""New Delhi"", ""New Delhi ""]",New Delhi,1.0
+City,whitespace_variant_group,"[""Noida"", ""Noida ""]",Noida,1.0
+City,whitespace_variant_group,"[""Panchkula"", ""Panchkula ""]",Panchkula,1.0
+City,whitespace_variant_group,"[""Ranchi"", ""Ranchi ""]",Ranchi,1.0
+City,whitespace_variant_group,"[""Siliguri"", ""Siliguri ""]",Siliguri,1.0
+City,whitespace_variant_group,"[""Trivandrum"", ""Trivandrum ""]",Trivandrum,1.0
+City,whitespace_variant_group,"[""bangalore"", ""bangalore ""]",bangalore,1.0
+City,whitespace_variant_group,"[""chennai"", ""chennai ""]",chennai,1.0
+City,whitespace_variant_group,"[""hyderabad"", ""hyderabad ""]",hyderabad,1.0
+City,whitespace_variant_group,"[""noida"", ""noida ""]",noida,1.0
+City,whitespace_variant_group,"[""pune"", ""pune ""]",pune,1.0

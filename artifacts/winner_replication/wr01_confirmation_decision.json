@@ -1,0 +1,21 @@
+{
+  "experiment": "WR01 Ridge sqrt target genuine confirmation",
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "folds_per_seed": 5,
+  "sqrt_inverse_rule": "prediction_raw = square(model.predict(X))",
+  "all_rmse_raw_scale": true,
+  "mean_delta_vs_frozen_ridge": -156178.6509599077,
+  "mean_delta_vs_frozen_blend": -22989.607493028045,
+  "median_delta_vs_frozen_blend": -37695.07464167103,
+  "std_delta_vs_frozen_blend": 27732.427759472448,
+  "all_seeds_improve_vs_frozen_blend": false,
+  "promotion_threshold": -100000.0,
+  "promote": false,
+  "runtime_seconds": 3.166081599993049,
+  "frozen_v1_unchanged": true,
+  "submission_generated": false
+}

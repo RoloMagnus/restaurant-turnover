@@ -1,0 +1,12 @@
+C:\Desktop\AI & ML PostGraduate Program\Projects\Hackaton - UT\restaurant_turnover\main.py:54: FutureWarning: Series.view is deprecated and will be removed in a future version. Use ``astype`` as an alternative to change the dtype.
+  tr_num = X_tr[col].view("int64").astype(float)
+C:\Desktop\AI & ML PostGraduate Program\Projects\Hackaton - UT\restaurant_turnover\main.py:55: FutureWarning: Series.view is deprecated and will be removed in a future version. Use ``astype`` as an alternative to change the dtype.
+  te_num = X_te[col].view("int64").astype(float)
+C:\Desktop\AI & ML PostGraduate Program\Projects\Hackaton - UT\restaurant_turnover\main.py:86: FutureWarning: Series.view is deprecated and will be removed in a future version. Use ``astype`` as an alternative to change the dtype.
+  X_tr[col] = X_tr[col].view("int64").astype(float)
+C:\Desktop\AI & ML PostGraduate Program\Projects\Hackaton - UT\restaurant_turnover\main.py:87: FutureWarning: Series.view is deprecated and will be removed in a future version. Use ``astype`` as an alternative to change the dtype.
+  X_te[col] = X_te[col].view("int64").astype(float)
+C:\Users\rolan\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\_lib\_util.py:1233: LinAlgWarning: Ill-conditioned matrix (rcond=1.07079e-36): result may not be accurate.
+  return f(*arrays, *other_args, **kwargs)
+C:\Users\rolan\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:695: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 5.704e+17, tolerance: 1.359e+14
+  model = cd_fast.enet_coordinate_descent(

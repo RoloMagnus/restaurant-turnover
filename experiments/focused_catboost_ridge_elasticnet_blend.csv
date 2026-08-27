@@ -1,0 +1,2 @@
+experiment,oof_rmse,catboost_weight,ridge_weight,elasticnet_weight
+catboost_ridge_elasticnet_oof_blend,20097389.205713525,0.5,0.45,0.04999999999999999

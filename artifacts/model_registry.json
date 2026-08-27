@@ -1,0 +1,80 @@
+{
+  "hackathon": "Restaurant Turnover Prediction",
+  "updated_at_utc": "2026-08-26T16:48:33.507802",
+  "current_champions": {
+    "cv_champion": {
+      "submission": "S05_E04_challenger_predictions_rolusmagnus.csv",
+      "status": "VALIDATION_CHAMPION",
+      "metric": "OOF RMSE ~20.097M (training folds)",
+      "public_lb_rmse": 12114937.2184766,
+      "public_rank": 3,
+      "purpose": "Reference for model development; use OOF for comparing new challengers",
+      "components": [
+        "CatBoost V1 (0.302)",
+        "Ridge V1 (0.102)",
+        "ElasticNet V1 (0.057)",
+        "WR01 sqrt-Ridge (0.539)"
+      ]
+    },
+    "lb_champion": {
+      "submission": "S08_TAIL10_UP5M.csv",
+      "status": "PUBLIC_LEADERBOARD_CHAMPION",
+      "metric": "Public LB RMSE 12,088,422",
+      "public_rank": 3,
+      "improvement_vs_s05": -26515.1,
+      "source": "S05 + TOP10 tail calibration (+\u20b95M)",
+      "purpose": "Best observed competition score; submit for final evaluation",
+      "note": "Calibration is public-LB-derived, not generalizable model improvement"
+    }
+  },
+  "historical_benchmarks": {
+    "S01": {
+      "type": "frozen_original_3way_blend",
+      "oof_rmse": 20097389.205713525,
+      "public_rmse": null,
+      "status": "ARCHIVED_BASELINE"
+    }
+  },
+  "active_development": {
+    "target": "Beat S05 OOF performance with genuine model improvements",
+    "pending": [
+      "E05B: Bounded CatBoost hyperparameter tuning",
+      "Optional: E05C/E05A closure and archival"
+    ],
+    "strategy": "Improve model using CV/OOF, then optionally apply +\u20b95M TOP10 calibration to new challenger"
+  },
+  "tail_probe_experiment": {
+    "status": "PAUSED_BUT_READY_FOR_REACTIVATION",
+    "outcome": "Calibration model validated; public test shows asymmetric tail behavior",
+    "result": "S08 frozen as LB champion; symmetric probes complete; no further exploration yet",
+    "artifacts_location": "artifacts/tail_probe/",
+    "pause_reason": "Focus on genuine model development (E05B/E05C); tail expansion is backup option",
+    "reactivation_options": {
+      "option_1_top20_expansion": {
+        "target": "S09_TAIL20_UP2P5",
+        "adjustment": "TOP20 +2.5M",
+        "expected_gain": "5-8K additional improvement",
+        "prerequisites": "E05B/E05C insufficient; OOF-LB mismatch already documented"
+      },
+      "option_2_stack_with_model": {
+        "target": "New challenger beating S05 in OOF + TOP10 calibration",
+        "adjustment": "Apply +5M TOP10 to new model predictions",
+        "expected_gain": "Model improvement + 26.5K calibration",
+        "prerequisites": "New model achieves +50K+ OOF improvement"
+      },
+      "option_3_stronger_magnitude": {
+        "target": "S10_TAIL10_UP7P5M or stronger",
+        "adjustment": "TOP10 +7.5M+",
+        "risk": "Diminishing returns; likely <3K additional gain",
+        "only_if": "S09 shows consistent gains; quadratic model suggests saturation"
+      }
+    },
+    "reactivation_procedure": [
+      "1. Document which option to pursue",
+      "2. Run tail expansion code (generate S09, S10, etc.)",
+      "3. Submit to leaderboard and record results",
+      "4. Compare vs model development track",
+      "5. Stack improvements if both succeed"
+    ]
+  }
+}

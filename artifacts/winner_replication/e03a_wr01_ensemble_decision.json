@@ -1,0 +1,9 @@
+{
+  "mean_delta_vs_frozen_blend": -132223.9240080143,
+  "median_delta_vs_frozen_blend": -144079.2528644204,
+  "std_delta_vs_frozen_blend": 18542.981263090638,
+  "all_seeds_improved": true,
+  "promotion_threshold": -100000.0,
+  "promote": true,
+  "oof_only": true
+}

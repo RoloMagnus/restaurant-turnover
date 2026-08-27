@@ -1,0 +1,22 @@
+{
+  "experiment": "E07 S05 frozen-weight substitution",
+  "replaced_component": "ridge_v1",
+  "weights": {
+    "catboost_v1": 0.302,
+    "ridge_v1": 0.102,
+    "elasticnet_v1": 0.057,
+    "ridge_wr01": 0.539
+  },
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "mean_paired_delta": -3839.7611497317753,
+  "seed_improvements": 0,
+  "promotion_threshold_rupiah": -50000.0,
+  "substitution_pass": false,
+  "strong_promotion": false,
+  "results_csv": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\experiments\\e07_s05_fixed_substitution.csv",
+  "submission_generated": false
+}

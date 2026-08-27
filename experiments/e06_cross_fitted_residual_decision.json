@@ -1,0 +1,200 @@
+{
+  "experiment": "E06 Cross-fitted residual learning against S05",
+  "status": "REJECT",
+  "rule": "mean paired improvement vs S05 >= \u20b950K and at least 2/3 seeds improve",
+  "baseline_s05_oof_rmse": 20097389.205713525,
+  "promotion_threshold": -50000.0,
+  "summary": [
+    {
+      "model_name": "linear",
+      "mean_paired_delta": 329626.9270773509,
+      "improved_seeds": 0,
+      "total_checks": 9,
+      "mean_s05_rmse": 19945007.795881588,
+      "mean_corrected_rmse": 20274634.722958937,
+      "promotion_threshold": -50000.0,
+      "promote": false
+    },
+    {
+      "model_name": "ridge",
+      "mean_paired_delta": 324034.3034641047,
+      "improved_seeds": 0,
+      "total_checks": 9,
+      "mean_s05_rmse": 19945007.795881588,
+      "mean_corrected_rmse": 20269042.099345695,
+      "promotion_threshold": -50000.0,
+      "promote": false
+    }
+  ],
+  "full_rows": [
+    {
+      "model_name": "linear",
+      "outer_seed": 7,
+      "cv_seed": 17,
+      "s05_rmse": 19885279.585300528,
+      "corrected_rmse": 20227272.775685206,
+      "paired_delta": 341993.19038467854,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 83,
+      "cv_seed": 17,
+      "s05_rmse": 19924341.430375244,
+      "corrected_rmse": 20282295.19036762,
+      "paired_delta": 357953.75999237597,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 211,
+      "cv_seed": 17,
+      "s05_rmse": 20025402.371968996,
+      "corrected_rmse": 20379322.045753315,
+      "paired_delta": 353919.6737843193,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 7,
+      "cv_seed": 42,
+      "s05_rmse": 19885279.585300528,
+      "corrected_rmse": 20209631.164274037,
+      "paired_delta": 324351.5789735094,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 83,
+      "cv_seed": 42,
+      "s05_rmse": 19924341.430375244,
+      "corrected_rmse": 20248726.88017219,
+      "paired_delta": 324385.44979694486,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 211,
+      "cv_seed": 42,
+      "s05_rmse": 20025402.371968996,
+      "corrected_rmse": 20332741.21489652,
+      "paired_delta": 307338.84292752296,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 7,
+      "cv_seed": 101,
+      "s05_rmse": 19885279.585300528,
+      "corrected_rmse": 20201868.87180085,
+      "paired_delta": 316589.28650032356,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 83,
+      "cv_seed": 101,
+      "s05_rmse": 19924341.430375244,
+      "corrected_rmse": 20248341.515812457,
+      "paired_delta": 324000.08543721214,
+      "improved": false
+    },
+    {
+      "model_name": "linear",
+      "outer_seed": 211,
+      "cv_seed": 101,
+      "s05_rmse": 20025402.371968996,
+      "corrected_rmse": 20341512.847868267,
+      "paired_delta": 316110.47589927167,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 7,
+      "cv_seed": 17,
+      "s05_rmse": 19885279.585300528,
+      "corrected_rmse": 20220597.15554316,
+      "paired_delta": 335317.5702426322,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 83,
+      "cv_seed": 17,
+      "s05_rmse": 19924341.430375244,
+      "corrected_rmse": 20275470.268517695,
+      "paired_delta": 351128.8381424509,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 211,
+      "cv_seed": 17,
+      "s05_rmse": 20025402.371968996,
+      "corrected_rmse": 20372965.828632265,
+      "paired_delta": 347563.45666326955,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 7,
+      "cv_seed": 42,
+      "s05_rmse": 19885279.585300528,
+      "corrected_rmse": 20204004.1746692,
+      "paired_delta": 318724.5893686712,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 83,
+      "cv_seed": 42,
+      "s05_rmse": 19924341.430375244,
+      "corrected_rmse": 20242711.569902714,
+      "paired_delta": 318370.1395274699,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 211,
+      "cv_seed": 42,
+      "s05_rmse": 20025402.371968996,
+      "corrected_rmse": 20326420.40494431,
+      "paired_delta": 301018.03297531605,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 7,
+      "cv_seed": 101,
+      "s05_rmse": 19885279.585300528,
+      "corrected_rmse": 20198239.41130119,
+      "paired_delta": 312959.82600066066,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 83,
+      "cv_seed": 101,
+      "s05_rmse": 19924341.430375244,
+      "corrected_rmse": 20243414.946043666,
+      "paired_delta": 319073.515668422,
+      "improved": false
+    },
+    {
+      "model_name": "ridge",
+      "outer_seed": 211,
+      "cv_seed": 101,
+      "s05_rmse": 20025402.371968996,
+      "corrected_rmse": 20337555.134557046,
+      "paired_delta": 312152.7625880502,
+      "improved": false
+    }
+  ],
+  "guardrails": {
+    "no_catboost_tuning": true,
+    "no_xgboost_tuning": true,
+    "no_lightgbm_tuning": true,
+    "no_leaderboard_submission": true
+  },
+  "recommendation": "No submission allowed; keep S05 and S08 frozen and stop the incremental branch unless E06 clears the repeated-CV gate."
+}

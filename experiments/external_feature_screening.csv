@@ -1,0 +1,2 @@
+family,feature_count,screen_seed,base_rmse,external_rmse,paired_delta,screen_pass,gate_threshold_rupiah
+EXT_CENSUS_RBI_TOURISM_GEO,30,42,20341038.40493927,20179865.039308213,-161173.3656310588,True,-25000.0

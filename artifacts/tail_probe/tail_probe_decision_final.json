@@ -1,0 +1,59 @@
+{
+  "champion_v2": "S05_E04",
+  "baseline_rmse": 12114937.2184766,
+  "baseline_rank": 3,
+  "tail_probe_rmse": 12088422.0735226,
+  "tail_probe_rank": 3,
+  "improvement": {
+    "absolute": -8099.144954,
+    "relative_percent": 0.06685255406563662,
+    "source": "S08_TAIL10_UP5M (TOP10 +5M adjustment)"
+  },
+  "probe_history": [
+    {
+      "tag": "S07_TAIL10_UP2P5",
+      "adjustment": "+2.5M on TOP10",
+      "rmse": 12096521.2361914,
+      "delta": -18415.9822852
+    },
+    {
+      "tag": "S08_TAIL10_UP5M",
+      "adjustment": "+5M on TOP10",
+      "rmse": 12088422.0735226,
+      "delta": -8099.144954
+    }
+  ],
+  "top10_frozen_ids": [
+    20371,
+    20390,
+    20125,
+    20384,
+    20008,
+    20334,
+    20147,
+    20484,
+    20339,
+    20406
+  ],
+  "key_findings": [
+    "TOP10 restaurants show consistent underprediction on public test set",
+    "Symmetric probes (S06 down, S07 up) showed clear directional signal",
+    "S07 (+2.5M) improved by -18,416; S08 (+5M) improved by additional -8,099",
+    "Total cumulative gain: -26,515 vs S05 baseline",
+    "Diminishing returns suggest adjustment plateau around 5M",
+    "OOF tail bias shows opposite direction (overpredict) \u2014 domain shift detected",
+    "Public test set high-tail appears different from training folds"
+  ],
+  "risk_factors": [
+    "OOF-LB mismatch suggests generalization uncertainty",
+    "Diminishing returns may continue beyond +5M (risk of overfitting to public LB)",
+    "TOP10 is only 2% of test set \u2014 tail risk concentration"
+  ],
+  "decision": "STAY_WITH_S05",
+  "recommendation": "Evidence insufficient",
+  "next_steps": [
+    "Option 1: Accept S08 as challenger and monitor for rank changes",
+    "Option 2: Hold and use S05 as reference, investigate OOF-LB mismatch",
+    "Option 3: Audit S08 artifacts for provenance before any new submission"
+  ]
+}

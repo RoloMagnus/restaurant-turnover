@@ -1,0 +1,10 @@
+{
+  "best_case": "all_six",
+  "best_rmse": 20075070.334304553,
+  "frozen_blend_rmse": 20097389.205713525,
+  "improvement_vs_frozen_blend": 22318.87140897289,
+  "promotion_threshold": 100000.0,
+  "promote": false,
+  "oof_only": true,
+  "submission_generated": false
+}

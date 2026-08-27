@@ -1,0 +1,304 @@
+{
+  "submission_id": "S01",
+  "status": "PASS",
+  "failures": [],
+  "train_shape": [
+    3493,
+    73
+  ],
+  "test_shape": [
+    500,
+    72
+  ],
+  "phase10_shape": [
+    3493,
+    119
+  ],
+  "oof_shape": [
+    31437,
+    7
+  ],
+  "train_predictor_count": 71,
+  "test_predictor_count": 71,
+  "train_predictors": [
+    "cuisine",
+    "restaurant_location",
+    "opening_day_of_restaurant",
+    "facebook_popularity_quotient",
+    "endorsed_by",
+    "instagram_popularity_quotient",
+    "fire_audit",
+    "liquor_license_obtained",
+    "situated_in_a_multi_complex",
+    "dedicated_parking",
+    "open_sitting_available",
+    "restaurant_tier",
+    "restaurant_type",
+    "restaurant_theme",
+    "restaurant_zomato_rating",
+    "restaurant_city_tier",
+    "order_wait_time",
+    "staff_responsiveness",
+    "value_for_money",
+    "hygiene_rating",
+    "food_rating",
+    "overall_restaurant_rating",
+    "live_music_rating",
+    "comedy_gigs_rating",
+    "value_deals_rating",
+    "live_sports_rating",
+    "ambience",
+    "lively",
+    "service",
+    "comfortability",
+    "privacy",
+    "city_raw",
+    "city_clean",
+    "primary_city",
+    "city_component_count",
+    "city_is_compound",
+    "city_is_region",
+    "city_is_alias",
+    "state",
+    "facebook_missing",
+    "instagram_missing",
+    "overall_rating_missing",
+    "ambience_missing",
+    "tier_missing",
+    "has_live_music",
+    "has_comedy",
+    "has_value_deals",
+    "has_live_sports",
+    "opening_year",
+    "opening_month",
+    "opening_quarter",
+    "opening_day",
+    "opening_day_of_week",
+    "restaurant_age_months",
+    "restaurant_age_years",
+    "opening_era",
+    "cuisine_count",
+    "city_frequency",
+    "city_is_rare_le_1",
+    "city_is_rare_le_2",
+    "city_is_rare_le_5",
+    "city_is_rare",
+    "city_raw_encoded",
+    "city_clean_encoded",
+    "primary_city_encoded",
+    "state_encoded",
+    "restaurant_location_encoded",
+    "endorsed_by_encoded",
+    "restaurant_type_encoded",
+    "restaurant_theme_encoded",
+    "opening_era_encoded"
+  ],
+  "test_predictors": [
+    "cuisine",
+    "restaurant_location",
+    "opening_day_of_restaurant",
+    "facebook_popularity_quotient",
+    "endorsed_by",
+    "instagram_popularity_quotient",
+    "fire_audit",
+    "liquor_license_obtained",
+    "situated_in_a_multi_complex",
+    "dedicated_parking",
+    "open_sitting_available",
+    "restaurant_tier",
+    "restaurant_type",
+    "restaurant_theme",
+    "restaurant_zomato_rating",
+    "restaurant_city_tier",
+    "order_wait_time",
+    "staff_responsiveness",
+    "value_for_money",
+    "hygiene_rating",
+    "food_rating",
+    "overall_restaurant_rating",
+    "live_music_rating",
+    "comedy_gigs_rating",
+    "value_deals_rating",
+    "live_sports_rating",
+    "ambience",
+    "lively",
+    "service",
+    "comfortability",
+    "privacy",
+    "city_raw",
+    "city_clean",
+    "primary_city",
+    "city_component_count",
+    "city_is_compound",
+    "city_is_region",
+    "city_is_alias",
+    "state",
+    "facebook_missing",
+    "instagram_missing",
+    "overall_rating_missing",
+    "ambience_missing",
+    "tier_missing",
+    "has_live_music",
+    "has_comedy",
+    "has_value_deals",
+    "has_live_sports",
+    "opening_year",
+    "opening_month",
+    "opening_quarter",
+    "opening_day",
+    "opening_day_of_week",
+    "restaurant_age_months",
+    "restaurant_age_years",
+    "opening_era",
+    "cuisine_count",
+    "city_frequency",
+    "city_is_rare_le_1",
+    "city_is_rare_le_2",
+    "city_is_rare_le_5",
+    "city_is_rare",
+    "city_raw_encoded",
+    "city_clean_encoded",
+    "primary_city_encoded",
+    "state_encoded",
+    "restaurant_location_encoded",
+    "endorsed_by_encoded",
+    "restaurant_type_encoded",
+    "restaurant_theme_encoded",
+    "opening_era_encoded"
+  ],
+  "model_configs": {
+    "catboost": {
+      "iterations": 2000,
+      "learning_rate": 0.03,
+      "depth": 6,
+      "random_state": 42,
+      "native_categorical": true,
+      "allow_writing_files": false
+    },
+    "ridge": {
+      "alpha": 10.0,
+      "random_state": 42
+    },
+    "elasticnet": {
+      "alpha": 0.1,
+      "l1_ratio": 0.2,
+      "max_iter": 10000,
+      "random_state": 42
+    }
+  },
+  "ensemble_weights": {
+    "catboost": 0.5,
+    "ridge": 0.45,
+    "elasticnet": 0.05
+  },
+  "prediction_range": {
+    "min": 13171577.96440322,
+    "max": 66771152.436903454,
+    "mean": 30288621.383879784
+  },
+  "checks": [
+    {
+      "check": "Exact train/test predictor names and order match",
+      "passed": true
+    },
+    {
+      "check": "Frozen processed_v1 predictor count is 71",
+      "passed": true
+    },
+    {
+      "check": "Target and ID excluded from predictors",
+      "passed": true
+    },
+    {
+      "check": "Train ID column exists",
+      "passed": true
+    },
+    {
+      "check": "Test ID column exists",
+      "passed": true
+    },
+    {
+      "check": "Train and test IDs are unique",
+      "passed": true
+    },
+    {
+      "check": "Train/test IDs do not overlap",
+      "passed": true
+    },
+    {
+      "check": "Processed train and Phase 10 IDs have identical order",
+      "passed": true
+    },
+    {
+      "check": "Train/test predictor dtypes match",
+      "passed": true
+    },
+    {
+      "check": "OOF contains nine historical model blocks",
+      "passed": true
+    },
+    {
+      "check": "Each OOF model block has 3493 rows",
+      "passed": true
+    },
+    {
+      "check": "Each OOF model block follows processed train ID order",
+      "passed": true
+    },
+    {
+      "check": "OOF contains all frozen blend component models",
+      "passed": true
+    },
+    {
+      "check": "S01 frozen blend submission file exists",
+      "passed": true
+    },
+    {
+      "check": "S01 schema matches external submission schema",
+      "passed": true
+    },
+    {
+      "check": "S01 IDs exactly follow raw test order",
+      "passed": true
+    },
+    {
+      "check": "S01 row count matches test row count",
+      "passed": true
+    },
+    {
+      "check": "S01 predictions are finite and positive",
+      "passed": true
+    },
+    {
+      "check": "S01 catboost component prediction file exists",
+      "passed": true
+    },
+    {
+      "check": "S01 catboost component IDs exactly follow test order",
+      "passed": true
+    },
+    {
+      "check": "S01 ridge component prediction file exists",
+      "passed": true
+    },
+    {
+      "check": "S01 ridge component IDs exactly follow test order",
+      "passed": true
+    },
+    {
+      "check": "S01 elasticnet component prediction file exists",
+      "passed": true
+    },
+    {
+      "check": "S01 elasticnet component IDs exactly follow test order",
+      "passed": true
+    },
+    {
+      "check": "S01 blend equals 0.50 CatBoost + 0.45 Ridge + 0.05 ElasticNet",
+      "passed": true
+    }
+  ],
+  "submission_path": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\submissions\\S01_frozen_v1_blend_rolusmagnus.csv",
+  "manifest_path": "C:\\Desktop\\AI & ML PostGraduate Program\\Projects\\Hackaton - UT\\restaurant_turnover\\experiments\\frozen_v1_manifest.json",
+  "submission_sha256": "8a2bc884c25c97e4da1350611894ff55a760d21c02aefe8ea7b6288ea76219e3"
+}

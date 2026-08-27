@@ -1,0 +1,59 @@
+{
+  "champion": "S05_E04",
+  "status": "PRODUCTION_CHAMPION",
+  "historical_benchmark": "S01_frozen_v1_blend_rolusmagnus",
+  "feature_pipeline": "processed_v1",
+  "predictor_count": 71,
+  "public_lb_rmse": 12114937.2184766,
+  "public_rank": 3,
+  "oof_rmse_reference": 20097389.205713525,
+  "components": [
+    "CatBoost V1",
+    "Ridge V1",
+    "ElasticNet V1",
+    "WR01 sqrt-target Ridge"
+  ],
+  "weights": {
+    "catboost_v1": 0.302,
+    "ridge_v1": 0.102,
+    "elasticnet_v1": 0.057,
+    "ridge_wr01": 0.539
+  },
+  "model_config": {
+    "catboost_v1": {
+      "iterations": 2000,
+      "learning_rate": 0.03,
+      "depth": 6,
+      "native_categorical": true,
+      "allow_writing_files": false,
+      "random_state": 42
+    },
+    "ridge_v1": {
+      "alpha": 10.0,
+      "random_state": 42
+    },
+    "elasticnet_v1": {
+      "alpha": 0.1,
+      "l1_ratio": 0.2,
+      "max_iter": 10000,
+      "random_state": 42
+    },
+    "ridge_wr01": {
+      "target_transform": "sqrt",
+      "inverse_transform": "square",
+      "alpha": 10.0
+    }
+  },
+  "confirmation_seeds": [7, 83, 211],
+  "submission_file": "submissions/S05_E04_challenger_predictions_rolusmagnus.csv",
+  "submission_sha256": "1cc7e1430e61d29eb269c921648d568c5e096bb767fd8a1662d4e8fbaa522aa4",
+  "prediction_summary": {
+    "mean": 29446586.20035717,
+    "std": 8107041.612873013,
+    "min": 12897137.208321858,
+    "max": 54957002.80312172
+  },
+  "leaderboard_submitted": true,
+  "new_challenger_must_beat": "S05_E04",
+  "created_at_utc": "2026-08-26T14:06:28+00:00"
+}

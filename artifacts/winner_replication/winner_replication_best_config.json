@@ -1,0 +1,69 @@
+{
+  "study": "Past Winner Replication Study",
+  "frozen_v1": {
+    "feature_pipeline": "processed_v1",
+    "predictor_count": 71,
+    "oof_rmse": 20097389.205713525
+  },
+  "experiments": [
+    "WR00",
+    "WR01",
+    "WR02",
+    "WR03",
+    "WR04",
+    "WR05",
+    "WR06",
+    "WR07",
+    "WR08",
+    "WR09"
+  ],
+  "models": [
+    "OLS",
+    "Ridge",
+    "ElasticNet"
+  ],
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "best_full_distribution_result": {
+    "experiment_id": "WR01",
+    "model": "Ridge",
+    "target_filter": "full_population",
+    "target_transform": "sqrt_inverse_square",
+    "feature_transform": "none",
+    "in_domain_rmse": 11885882.393889798,
+    "full_distribution_rmse": 19811311.385149755,
+    "mae": 10319863.514280314,
+    "medae": 7280356.983229873,
+    "r2": 0.14885957448906934,
+    "bias": 1649786.1424944524,
+    "prediction_std": 8856157.194255091,
+    "target_std": 21416527.91664005,
+    "top10_rmse": 54969548.180186614,
+    "bottom90_rmse": 9785795.123035291,
+    "runtime": 12.721233900010702
+  },
+  "best_WR03_restricted_strategy": {
+    "experiment_id": "WR03",
+    "model": "Ridge",
+    "target_filter": "Annual Turnover < \u20b9100M",
+    "target_transform": "sqrt_inverse_square",
+    "feature_transform": "none",
+    "in_domain_rmse": 11773140.150275674,
+    "full_distribution_rmse": 19927548.55572063,
+    "mae": 10180305.211007845,
+    "medae": 7037314.806332662,
+    "r2": 0.1386873123170774,
+    "bias": 2495089.5404941295,
+    "prediction_std": 8262557.872360186,
+    "target_std": 21416527.91664005,
+    "top10_rmse": 56150458.65522769,
+    "bottom90_rmse": 9317014.572108066,
+    "runtime": 9.74250849999953
+  },
+  "ols_selection_note": "WR09 is represented as a fold-local, bounded numeric selection stage in the report; VIF/p-values remain diagnostics and are not used as optimization metrics.",
+  "runtime_seconds": 1076.3844399000081,
+  "submission_generated": false
+}

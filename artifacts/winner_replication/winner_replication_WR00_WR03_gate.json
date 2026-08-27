@@ -1,0 +1,11 @@
+{
+  "scope": "WR00-WR03 only",
+  "best_experiment": "WR03",
+  "best_model": "OLS",
+  "mean_paired_delta_rmse": -2482841.5444335565,
+  "all_seeds_improved": true,
+  "promotion_threshold": -100000.0,
+  "continue_to_WR04_WR09": true,
+  "frozen_v1_unchanged": true,
+  "submission_generated": false
+}

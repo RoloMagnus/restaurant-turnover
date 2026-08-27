@@ -1,0 +1,4 @@
+experiment,oof_rmse,mean_fold_rmse
+ridge_base,20254692.052045543,20018739.594131235
+ridge_tail_probability_features,20283822.39148401,20052937.48575607
+ridge_tail_probability_plus_interactions,20312121.725810215,20077382.551342096

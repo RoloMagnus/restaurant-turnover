@@ -1,0 +1,6 @@
+candidate,rmse,promote
+blend_plus_q90_interaction,20081469.467752155,True
+frozen_blend,20097389.205713525,False
+cross_fitted_linear,20097613.703183834,False
+cross_fitted_scale,20100294.127768748,False
+cross_fitted_spline,20130065.550070256,False
